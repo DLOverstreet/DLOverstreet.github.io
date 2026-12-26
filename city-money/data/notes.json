@@ -1,0 +1,51 @@
+{
+ "mesa-az": {
+  "text": "Mesa hasn't charged a general property tax since 1945. The property tax it does collect pays off voter-approved bonds, and the city moves some of its utility revenue over to help pay for everyday services.",
+  "sources": [
+   [
+    "City of Mesa budget office",
+    "https://www.mesaaz.gov/Government/Management-Budget/Budget/Available-Revenue-Resources"
+   ],
+   [
+    "City of Mesa utility rates",
+    "https://www.mesaaz.gov/Government/Management-Budget/Utility-Rates"
+   ]
+  ]
+ },
+ "tucson-az": {
+  "text": "In March 2025, about 70% of Tucson voters turned down Proposition 414, a half-cent sales tax increase that would have paid for police, fire, housing and community programs over 10 years. The figures on this page come from the budget year before that vote.",
+  "sources": [
+   [
+    "Ballotpedia",
+    "https://ballotpedia.org/Tucson,_Arizona,_Proposition_414,_Increased_Sales_Tax_Measure_(March_2025)"
+   ]
+  ]
+ },
+ "chandler-az": {
+  "text": "Chandler's general sales tax rate is 1.5%, which the city says is the lowest in Arizona. Its council has also lowered the main property tax rate 11 years in a row, most recently in June 2026.",
+  "sources": [
+   [
+    "City of Chandler",
+    "https://www.chandleraz.gov/news-center/chandler-city-council-approves-budget-and-capital-improvement-program-lowering-primary"
+   ]
+  ]
+ },
+ "gilbert-az": {
+  "text": "Gilbert raised its sales tax rate from 1.5% to 2% on January 1, 2025, its first change since 2000. The figures on this page come from the year before the increase, so newer budgets will show more sales tax money.",
+  "sources": [
+   [
+    "Arizona Department of Revenue",
+    "https://azdor.gov/model-city-tax-code/city-profile/gilbert"
+   ]
+  ]
+ },
+ "peoria-az": {
+  "text": "Peoria's $1.185 billion budget for the year that started in July 2026 kept its sales and property tax rates the same. The city hasn't raised its sales tax rate in 20 years.",
+  "sources": [
+   [
+    "Rose Law Group Reporter, from the Peoria Times",
+    "https://roselawgroupreporter.com/2026/04/peoria-city-council-reviews-proposed-budget/"
+   ]
+  ]
+ }
+}

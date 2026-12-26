@@ -1,0 +1,20 @@
+{
+ "published": [
+  "mesa-az",
+  "tucson-az",
+  "chandler-az",
+  "gilbert-az",
+  "peoria-az"
+ ],
+ "queue": [
+  "surprise-az",
+  "buckeye-az",
+  "flagstaff-az",
+  "queen-creek-az",
+  "maricopa-az",
+  "casa-grande-az",
+  "lake-havasu-city-az",
+  "bullhead-city-az",
+  "apache-junction-az"
+ ]
+}
