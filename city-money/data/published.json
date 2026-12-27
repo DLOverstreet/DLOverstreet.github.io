@@ -4,17 +4,33 @@
   "tucson-az",
   "chandler-az",
   "gilbert-az",
-  "peoria-az"
- ],
- "queue": [
+  "peoria-az",
   "surprise-az",
-  "buckeye-az",
   "flagstaff-az",
-  "queen-creek-az",
   "maricopa-az",
   "casa-grande-az",
+  "bullhead-city-az"
+ ],
+ "queue": [
+  "apache-junction-az",
   "lake-havasu-city-az",
-  "bullhead-city-az",
-  "apache-junction-az"
- ]
+  "los-angeles-ca",
+  "houston-tx",
+  "honolulu-hi",
+  "columbus-oh",
+  "charlotte-nc",
+  "seattle-wa",
+  "oklahoma-city-ok",
+  "portland-or",
+  "detroit-mi",
+  "milwaukee-wi",
+  "albuquerque-nm",
+  "kansas-city-mo",
+  "omaha-ne",
+  "minneapolis-mn",
+  "wichita-ks"
+ ],
+ "removed": {
+  "buckeye-az": "Running city offices came to 4.3 times the typical similar city, more than half of it construction"
+ }
 }

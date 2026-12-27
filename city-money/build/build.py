@@ -90,11 +90,12 @@ def page(r, all_, notes):
     n = notes[r["slug"]]; src = "(" + ", ".join(f'<a href="{E(u)}">{E(l)}</a>' for l, u in n["sources"]) + ")"; zero = [CMP[k].lower() for k in ("police", "fire", "parks_libraries") if r[k] == 0]
     ztext = f' <p>The city reported no spending on {join(zero)}, which usually means a county, special district or another city provides it.</p>' if zero else ""
     yr = "the year ending June 30, 2024" if r["fiscal_year_end"] == "0630" else "the fiscal year covered by the Census Bureau's 2024 survey"
+    lead = "The largest piece was" if r["other_spending"] <= et[0][1] else "Outside of a catch-all group for everything else, the largest piece was"
     desc = f"How {full} raises and spends its money: ${X/pop:,.0f} per resident, broken down by service and compared with similar cities, using Census Bureau data."
     emb = f'<iframe src="{url}embed.html" title="How {E(full)} spends its money" width="100%" height="770" style="border:0;max-width:640px"></iframe><p>Chart: <a href="https://polimetrics.substack.com/">PoliMetrics</a></p>'
     body = f"""<header><div><a href="{BASE}">Where Your City's Money Goes</a><a href="{SUB}">Subscribe</a></div></header><main>
 <h1>Where {E(c)}'s money goes</h1>
-<p class="lead">{E(full)} has {pop:,} residents. In {yr}, the city spent {big(X)}, or ${X/pop:,.0f} for each person who lives there. The largest piece was {E(EXP[et[0][0]].lower())}, followed by {E(EXP[et[1][0]].lower())}.</p>
+<p class="lead">{E(full)} has {pop:,} residents. In {yr}, the city spent {big(X)}, or ${X/pop:,.0f} for each person who lives there. {lead} {E(EXP[et[0][0]].lower())}, followed by {E(EXP[et[1][0]].lower())}.</p>
 <p>{E(n['text'])} {src}</p>
 <h2>What the city spends on</h2><p class="sub">Dollars per resident, including construction</p>{bars(r, EXP, X)}{ztext}
 <h2>Where the money comes from</h2><p class="sub">Dollars per resident</p>{bars(r, REV, R)}
